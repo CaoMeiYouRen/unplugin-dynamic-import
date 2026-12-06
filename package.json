@@ -99,6 +99,7 @@
     "@semantic-release/changelog": "^6.0.0",
     "@semantic-release/git": "^10.0.0",
     "@types/node": "^22.15.21",
+    "acorn": "^8.17.0",
     "bumpp": "^10.1.1",
     "conventional-changelog-cmyr-config": "^2.1.1",
     "eslint": "^9.27.0",
@@ -108,7 +109,7 @@
     "tsdown": "^0.12.0",
     "tsx": "^4.19.4",
     "typescript": "^5.8.3",
-    "vite": "^6.3.5",
+    "vite": "^6.4.4",
     "vitest": "^3.2.6",
     "webpack": "^5.99.9"
   }
