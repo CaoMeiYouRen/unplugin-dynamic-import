@@ -95,7 +95,7 @@
   "devDependencies": {
     "@antfu/eslint-config": "^4.13.2",
     "@nuxt/kit": "^3.17.4",
-    "@nuxt/schema": "^3.17.4",
+    "@nuxt/schema": "^4.6.4",
     "@semantic-release/changelog": "^6.0.0",
     "@semantic-release/git": "^10.0.0",
     "@types/node": "^22.15.21",
@@ -110,7 +110,7 @@
     "tsx": "^4.19.4",
     "typescript": "^5.8.3",
     "vite": "^6.4.4",
-    "vitest": "^3.2.6",
+    "vitest": "^4.1.12",
     "webpack": "^5.99.9"
   }
 }
